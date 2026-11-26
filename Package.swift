@@ -37,7 +37,7 @@ let package = Package(
                           ]
         ),
         .binaryTarget(name: "videoRecordingComponent",
-        url: "https://facephicorp.jfrog.io/artifactory/spm-pro-fphi/SDK/FPHISDKVideoRecordingComponent/2.12.1/videoRecordingComponent.zip",
-        checksum: "7e2107ee15fc0b1e38c3c3e89aee053c8716b2991118d729f9bf26d72bc0c527"),
+        url: "https://facephicorp.jfrog.io/artifactory/spm-pro-fphi/SDK/FPHISDKVideoRecordingComponent/2.12.2/videoRecordingComponent.zip",
+        checksum: "e875373db11633a94c4411b8a11b007ae60f7a988889351a8601ef8c724b5437"),
     ]
 )
